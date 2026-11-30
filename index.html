@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Alecrim | Cozinha brasileira contemporânea</title>
+  <meta name="description" content="Casa Alecrim: restaurante de cozinha brasileira contemporânea, com ingredientes frescos e ambiente acolhedor. Veja o cardápio e reserve sua mesa.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo" id="topo">
+    <div class="container topo__inner">
+      <a href="#inicio" class="marca" aria-label="Casa Alecrim, início">
+        <img src="assets/favicon.svg" alt="" width="32" height="32">
+        <span>Casa Alecrim</span>
+      </a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+        <a href="#reserva" class="btn btn--pequeno">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <p class="sobretitulo">Cozinha brasileira contemporânea</p>
+          <h1>Sabores de casa, com um toque de alecrim.</h1>
+          <p class="hero__lead">Ingredientes frescos de pequenos produtores, receitas de família reinventadas e uma mesa sempre pronta para receber você.</p>
+          <div class="hero__acoes">
+            <a href="#reserva" class="btn">Reservar uma mesa</a>
+            <a href="#cardapio" class="btn btn--contorno">Ver cardápio</a>
+          </div>
+        </div>
+        <div class="hero__arte" aria-hidden="true">
+          <svg viewBox="0 0 400 400" class="prato">
+            <circle cx="200" cy="200" r="190" fill="#f4ede1"/>
+            <circle cx="200" cy="200" r="150" fill="#fffaf2" stroke="#e6d9c3" stroke-width="4"/>
+            <circle cx="170" cy="180" r="48" fill="#d9822b"/>
+            <circle cx="235" cy="225" r="40" fill="#b5462f"/>
+            <circle cx="215" cy="160" r="26" fill="#e9b949"/>
+            <circle cx="160" cy="245" r="22" fill="#7a8f3a"/>
+            <path d="M120 120 C 170 150, 230 110, 290 150" stroke="#4f6b3a" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <g fill="#5f7f45">
+              <ellipse cx="140" cy="128" rx="14" ry="6" transform="rotate(-30 140 128)"/>
+              <ellipse cx="170" cy="138" rx="14" ry="6" transform="rotate(20 170 138)"/>
+              <ellipse cx="200" cy="130" rx="14" ry="6" transform="rotate(-25 200 130)"/>
+              <ellipse cx="232" cy="132" rx="14" ry="6" transform="rotate(25 232 132)"/>
+              <ellipse cx="262" cy="140" rx="14" ry="6" transform="rotate(-20 262 140)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="destaques">
+      <div class="container destaques__grid">
+        <div class="destaque">
+          <span class="destaque__icone" aria-hidden="true">🌿</span>
+          <h3>Ingredientes frescos</h3>
+          <p>Hortaliças orgânicas e carnes de produtores locais, escolhidas toda semana.</p>
+        </div>
+        <div class="destaque">
+          <span class="destaque__icone" aria-hidden="true">🔥</span>
+          <h3>Forno a lenha</h3>
+          <p>Pães, assados e sobremesas preparados no calor do nosso forno.</p>
+        </div>
+        <div class="destaque">
+          <span class="destaque__icone" aria-hidden="true">🍷</span>
+          <h3>Carta de vinhos</h3>
+          <p>Rótulos nacionais e sul-americanos para harmonizar com cada prato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="sobre">
+      <div class="container sobre">
+        <div class="sobre__arte" aria-hidden="true">
+          <div class="moldura">
+            <svg viewBox="0 0 300 360">
+              <rect width="300" height="360" rx="18" fill="#4f6b3a"/>
+              <path d="M40 300 L150 90 L260 300 Z" fill="#6f8c4f"/>
+              <rect x="110" y="210" width="80" height="90" rx="40" fill="#f4ede1"/>
+              <circle cx="150" cy="70" r="26" fill="#e9b949"/>
+              <path d="M0 300 H300 V360 H0 Z" fill="#3c5230"/>
+            </svg>
+          </div>
+        </div>
+        <div class="sobre__texto">
+          <p class="sobretitulo">Nossa história</p>
+          <h2>Uma cozinha nascida em volta da mesa</h2>
+          <p>A Casa Alecrim começou como um almoço de domingo entre amigos e virou um restaurante de bairro. Até hoje, a ideia é a mesma: comida honesta, feita sem pressa, servida para quem gosta de conversar.</p>
+          <p>Nosso cardápio muda com as estações e valoriza o que a terra oferece em cada época do ano. Cada prato tem um pouco de memória afetiva e muito cuidado.</p>
+          <ul class="numeros">
+            <li><strong>12</strong><span>anos de história</span></li>
+            <li><strong>30+</strong><span>produtores parceiros</span></li>
+            <li><strong>4,9</strong><span>nota dos clientes</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--clara" id="cardapio">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="sobretitulo">Cardápio</p>
+          <h2>Escolha o seu favorito</h2>
+        </div>
+        <div class="abas" role="tablist" aria-label="Categorias do cardápio">
+          <button role="tab" class="aba ativa" aria-selected="true" data-categoria="entradas">Entradas</button>
+          <button role="tab" class="aba" aria-selected="false" data-categoria="principais">Pratos principais</button>
+          <button role="tab" class="aba" aria-selected="false" data-categoria="sobremesas">Sobremesas</button>
+          <button role="tab" class="aba" aria-selected="false" data-categoria="bebidas">Bebidas</button>
+        </div>
+        <div class="cardapio" id="lista-cardapio" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="secao" id="depoimentos">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <p class="sobretitulo">Depoimentos</p>
+          <h2>O que dizem nossos clientes</h2>
+        </div>
+        <div class="depoimentos">
+          <figure class="depoimento">
+            <blockquote>“O arroz de pato é simplesmente o melhor que já comi. Ambiente aconchegante e atendimento impecável.”</blockquote>
+            <figcaption>Mariana S.</figcaption>
+          </figure>
+          <figure class="depoimento">
+            <blockquote>“Fomos comemorar nosso aniversário de casamento e saímos encantados. A sobremesa de goiabada é imperdível!”</blockquote>
+            <figcaption>Ricardo e Paula</figcaption>
+          </figure>
+          <figure class="depoimento">
+            <blockquote>“Ótima carta de vinhos e pratos que mudam a cada estação. Sempre tem uma novidade para provar.”</blockquote>
+            <figcaption>João P.</figcaption>
+          </figure>
+        </div>
+        <p class="aviso">Depoimentos ilustrativos.</p>
+      </div>
+    </section>
+
+    <section class="secao secao--escura" id="reserva">
+      <div class="container reserva">
+        <div class="reserva__texto">
+          <p class="sobretitulo">Reservas</p>
+          <h2>Garanta a sua mesa</h2>
+          <p>Preencha o formulário e confirmaremos sua reserva por telefone ou e-mail. Para grupos com mais de 10 pessoas, fale diretamente com a gente.</p>
+        </div>
+        <form class="form" id="form-reserva" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" autocomplete="tel" placeholder="(11) 90000-0000" required>
+          </div>
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="data">Data</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+            <div class="campo">
+              <label for="horario">Horário</label>
+              <select id="horario" name="horario" required>
+                <option value="">Selecione</option>
+                <option>12:00</option><option>13:00</option><option>14:00</option>
+                <option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="pessoas">Número de pessoas</label>
+            <input id="pessoas" name="pessoas" type="number" min="1" max="10" value="2" required>
+          </div>
+          <button type="submit" class="btn btn--claro">Solicitar reserva</button>
+          <p class="form__mensagem" id="form-mensagem" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao" id="contato">
+      <div class="container contato">
+        <div>
+          <p class="sobretitulo">Visite-nos</p>
+          <h2>Onde estamos</h2>
+          <p class="contato__item"><strong>Endereço</strong><br>Rua das Ervas, 123 · Jardim Primavera<br>São Paulo, SP</p>
+          <p class="contato__item"><strong>Telefone</strong><br>(11) 4000-0000</p>
+          <p class="contato__item"><strong>E-mail</strong><br>contato@casaalecrim.exemplo</p>
+        </div>
+        <div>
+          <h3>Horário de funcionamento</h3>
+          <table class="horarios">
+            <tbody>
+              <tr><th>Segunda</th><td>Fechado</td></tr>
+              <tr><th>Terça a quinta</th><td>12h às 15h · 19h às 23h</td></tr>
+              <tr><th>Sexta e sábado</th><td>12h às 16h · 19h às 0h</td></tr>
+              <tr><th>Domingo</th><td>12h às 17h</td></tr>
+            </tbody>
+          </table>
+          <p class="aviso">Endereço, telefone e e-mail fictícios.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <p>© <span id="ano"></span> Casa Alecrim. Restaurante fictício para demonstração.</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
