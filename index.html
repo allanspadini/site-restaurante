@@ -3,164 +3,160 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Casa Alecrim | Cozinha brasileira contemporânea</title>
-  <meta name="description" content="Casa Alecrim: restaurante de cozinha brasileira contemporânea, com ingredientes frescos e ambiente acolhedor. Veja o cardápio e reserve sua mesa.">
+  <title>Taverna do Javali Dourado | Hamburgueria medieval</title>
+  <meta name="description" content="Taverna do Javali Dourado: hamburgueria temática medieval com banquetes, poções e hidromel. Veja o cardápio e reserve sua mesa no salão.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topo" id="topo">
     <div class="container topo__inner">
-      <a href="#inicio" class="marca" aria-label="Casa Alecrim, início">
-        <img src="assets/favicon.svg" alt="" width="32" height="32">
-        <span>Casa Alecrim</span>
+      <a href="#inicio" class="marca" aria-label="Taverna do Javali Dourado, início">
+        <img src="assets/favicon.svg" alt="" width="40" height="40">
+        <span>Javali Dourado</span>
       </a>
       <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
         <span></span><span></span><span></span>
       </button>
       <nav id="menu" class="menu">
-        <a href="#sobre">Sobre</a>
+        <a href="#taverna">A Taverna</a>
         <a href="#cardapio">Cardápio</a>
-        <a href="#depoimentos">Depoimentos</a>
+        <a href="#saloes">Salões</a>
         <a href="#contato">Contato</a>
-        <a href="#reserva" class="btn btn--pequeno">Reservar</a>
+        <a href="#reserva" class="btn btn--pequeno">Reservas</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero" id="inicio">
+      <div class="hero__tochas" aria-hidden="true"><span class="tocha"></span><span class="tocha"></span></div>
       <div class="container hero__inner">
-        <div class="hero__texto">
-          <p class="sobretitulo">Cozinha brasileira contemporânea</p>
-          <h1>Sabores de casa, com um toque de alecrim.</h1>
-          <p class="hero__lead">Ingredientes frescos de pequenos produtores, receitas de família reinventadas e uma mesa sempre pronta para receber você.</p>
-          <div class="hero__acoes">
-            <a href="#reserva" class="btn">Reservar uma mesa</a>
-            <a href="#cardapio" class="btn btn--contorno">Ver cardápio</a>
+        <svg class="brasao" viewBox="0 0 200 230" aria-hidden="true">
+          <path d="M100 8 L188 36 V110 C188 165 150 200 100 222 C50 200 12 165 12 110 V36 Z" fill="#5a1414" stroke="#c9a227" stroke-width="6"/>
+          <path d="M100 26 L172 49 V110 C172 156 140 185 100 204 C60 185 28 156 28 110 V49 Z" fill="none" stroke="#c9a227" stroke-width="2" opacity=".6"/>
+          <g fill="#c9a227">
+            <path d="M58 118 C58 92 80 80 104 82 C126 84 142 96 146 112 L158 116 L146 124 C144 140 128 150 106 150 L80 150 L72 164 L66 150 C60 142 58 130 58 118 Z"/>
+            <path d="M70 92 L60 72 L80 86 Z"/>
+            <path d="M146 118 C156 110 164 104 170 104 C164 112 158 120 148 126 Z" fill="#f3e3b5"/>
+          </g>
+          <circle cx="126" cy="106" r="4" fill="#2a160c"/>
+          <path d="M60 40 L70 58 M140 40 L130 58" stroke="#c9a227" stroke-width="3"/>
+        </svg>
+        <p class="sobretitulo">Hamburgueria medieval · desde o Ano do Dragão</p>
+        <h1>Taverna do Javali Dourado</h1>
+        <p class="hero__lead">Viajantes, guerreiros e magos: o fogo está aceso, o hidromel gelado e o banquete à vossa espera.</p>
+        <div class="hero__acoes">
+          <a href="#reserva" class="btn">Reservar mesa no salão</a>
+          <a href="#cardapio" class="btn btn--contorno">Ver o cardápio</a>
+        </div>
+      </div>
+      <div class="ornamento" aria-hidden="true">⚜</div>
+    </section>
+
+    <section class="secao" id="taverna">
+      <div class="container">
+        <article class="pergaminho">
+          <p class="sobretitulo sobretitulo--escuro">Proclamação</p>
+          <h2>Aos reinos vizinhos e terras distantes</h2>
+          <p class="capitular">Saibam todos que, em meio à estrada do comércio, ergue-se uma taverna onde nenhum viajante passa fome nem sede. Aqui, cavaleiros cansados de batalha, bárbaros de apetite voraz e feiticeiros de longas barbas dividem a mesma mesa de carvalho.</p>
+          <p>Nossos cozinheiros forjam hambúrgueres em brasa viva, temperados com especiarias trazidas por caravanas do oriente. Nossos alquimistas preparam poções, com e sem álcool, capazes de restaurar a coragem do mais abatido aventureiro.</p>
+          <p>Entrai sem receio. O taverneiro guarda um lugar perto da lareira para vós.</p>
+          <p class="assinatura">— Bartolomeu, o Taverneiro</p>
+          <div class="selo-cera" aria-hidden="true">JD</div>
+        </article>
+
+        <div class="virtudes">
+          <div class="virtude">
+            <span class="virtude__icone" aria-hidden="true">🔥</span>
+            <h3>Brasa viva</h3>
+            <p>Carnes grelhadas no fogo de lenha, como nos banquetes dos antigos reis.</p>
+          </div>
+          <div class="virtude">
+            <span class="virtude__icone" aria-hidden="true">🍺</span>
+            <h3>Hidromel e cervejas</h3>
+            <p>Hidromel da casa e cervejas artesanais servidas em canecas de barro.</p>
+          </div>
+          <div class="virtude">
+            <span class="virtude__icone" aria-hidden="true">🛡️</span>
+            <h3>Salões temáticos</h3>
+            <p>Masmorra, salão do trono e taverna: escolha o cenário da sua aventura.</p>
           </div>
         </div>
-        <div class="hero__arte" aria-hidden="true">
-          <svg viewBox="0 0 400 400" class="prato">
-            <circle cx="200" cy="200" r="190" fill="#f4ede1"/>
-            <circle cx="200" cy="200" r="150" fill="#fffaf2" stroke="#e6d9c3" stroke-width="4"/>
-            <circle cx="170" cy="180" r="48" fill="#d9822b"/>
-            <circle cx="235" cy="225" r="40" fill="#b5462f"/>
-            <circle cx="215" cy="160" r="26" fill="#e9b949"/>
-            <circle cx="160" cy="245" r="22" fill="#7a8f3a"/>
-            <path d="M120 120 C 170 150, 230 110, 290 150" stroke="#4f6b3a" stroke-width="6" fill="none" stroke-linecap="round"/>
-            <g fill="#5f7f45">
-              <ellipse cx="140" cy="128" rx="14" ry="6" transform="rotate(-30 140 128)"/>
-              <ellipse cx="170" cy="138" rx="14" ry="6" transform="rotate(20 170 138)"/>
-              <ellipse cx="200" cy="130" rx="14" ry="6" transform="rotate(-25 200 130)"/>
-              <ellipse cx="232" cy="132" rx="14" ry="6" transform="rotate(25 232 132)"/>
-              <ellipse cx="262" cy="140" rx="14" ry="6" transform="rotate(-20 262 140)"/>
-            </g>
-          </svg>
-        </div>
       </div>
     </section>
 
-    <section class="destaques">
-      <div class="container destaques__grid">
-        <div class="destaque">
-          <span class="destaque__icone" aria-hidden="true">🌿</span>
-          <h3>Ingredientes frescos</h3>
-          <p>Hortaliças orgânicas e carnes de produtores locais, escolhidas toda semana.</p>
-        </div>
-        <div class="destaque">
-          <span class="destaque__icone" aria-hidden="true">🔥</span>
-          <h3>Forno a lenha</h3>
-          <p>Pães, assados e sobremesas preparados no calor do nosso forno.</p>
-        </div>
-        <div class="destaque">
-          <span class="destaque__icone" aria-hidden="true">🍷</span>
-          <h3>Carta de vinhos</h3>
-          <p>Rótulos nacionais e sul-americanos para harmonizar com cada prato.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="secao" id="sobre">
-      <div class="container sobre">
-        <div class="sobre__arte" aria-hidden="true">
-          <div class="moldura">
-            <svg viewBox="0 0 300 360">
-              <rect width="300" height="360" rx="18" fill="#4f6b3a"/>
-              <path d="M40 300 L150 90 L260 300 Z" fill="#6f8c4f"/>
-              <rect x="110" y="210" width="80" height="90" rx="40" fill="#f4ede1"/>
-              <circle cx="150" cy="70" r="26" fill="#e9b949"/>
-              <path d="M0 300 H300 V360 H0 Z" fill="#3c5230"/>
-            </svg>
-          </div>
-        </div>
-        <div class="sobre__texto">
-          <p class="sobretitulo">Nossa história</p>
-          <h2>Uma cozinha nascida em volta da mesa</h2>
-          <p>A Casa Alecrim começou como um almoço de domingo entre amigos e virou um restaurante de bairro. Até hoje, a ideia é a mesma: comida honesta, feita sem pressa, servida para quem gosta de conversar.</p>
-          <p>Nosso cardápio muda com as estações e valoriza o que a terra oferece em cada época do ano. Cada prato tem um pouco de memória afetiva e muito cuidado.</p>
-          <ul class="numeros">
-            <li><strong>12</strong><span>anos de história</span></li>
-            <li><strong>30+</strong><span>produtores parceiros</span></li>
-            <li><strong>4,9</strong><span>nota dos clientes</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="secao secao--clara" id="cardapio">
+    <section class="secao secao--madeira" id="cardapio">
       <div class="container">
         <div class="cabecalho-secao">
-          <p class="sobretitulo">Cardápio</p>
-          <h2>Escolha o seu favorito</h2>
+          <p class="sobretitulo">O Cardápio</p>
+          <h2>Banquetes para todas as classes</h2>
+          <div class="divisor" aria-hidden="true"><span>⚔</span></div>
         </div>
         <div class="abas" role="tablist" aria-label="Categorias do cardápio">
-          <button role="tab" class="aba ativa" aria-selected="true" data-categoria="entradas">Entradas</button>
-          <button role="tab" class="aba" aria-selected="false" data-categoria="principais">Pratos principais</button>
+          <button role="tab" class="aba ativa" aria-selected="true" data-categoria="entradas">Petiscos</button>
+          <button role="tab" class="aba" aria-selected="false" data-categoria="principais">Hambúrgueres</button>
           <button role="tab" class="aba" aria-selected="false" data-categoria="sobremesas">Sobremesas</button>
-          <button role="tab" class="aba" aria-selected="false" data-categoria="bebidas">Bebidas</button>
+          <button role="tab" class="aba" aria-selected="false" data-categoria="bebidas">Poções</button>
         </div>
         <div class="cardapio" id="lista-cardapio" role="tabpanel" aria-live="polite"></div>
       </div>
     </section>
 
-    <section class="secao" id="depoimentos">
+    <section class="secao" id="saloes">
       <div class="container">
         <div class="cabecalho-secao">
-          <p class="sobretitulo">Depoimentos</p>
-          <h2>O que dizem nossos clientes</h2>
+          <p class="sobretitulo sobretitulo--escuro">Os Salões</p>
+          <h2>Escolha onde travar sua batalha</h2>
+          <div class="divisor divisor--escuro" aria-hidden="true"><span>⚔</span></div>
         </div>
+        <div class="saloes">
+          <figure class="salao">
+            <div class="salao__arte salao__arte--masmorra" aria-hidden="true">⛓️</div>
+            <figcaption><h3>A Masmorra</h3><p>Paredes de pedra, correntes e luz de tochas. Para os de coração valente.</p></figcaption>
+          </figure>
+          <figure class="salao">
+            <div class="salao__arte salao__arte--trono" aria-hidden="true">👑</div>
+            <figcaption><h3>Salão do Trono</h3><p>Mesa longa e cadeira real para aniversários e grandes comemorações.</p></figcaption>
+          </figure>
+          <figure class="salao">
+            <div class="salao__arte salao__arte--taverna" aria-hidden="true">🍻</div>
+            <figcaption><h3>A Taverna</h3><p>Barris, canecas e música de alaúde. O coração da casa.</p></figcaption>
+          </figure>
+        </div>
+
         <div class="depoimentos">
           <figure class="depoimento">
-            <blockquote>“O arroz de pato é simplesmente o melhor que já comi. Ambiente aconchegante e atendimento impecável.”</blockquote>
-            <figcaption>Mariana S.</figcaption>
+            <blockquote>“Vim de terras distantes e saí com a barriga cheia e a alma em paz. O hambúrguer do dragão é lendário!”</blockquote>
+            <figcaption>Sir Henrique, cavaleiro errante</figcaption>
           </figure>
           <figure class="depoimento">
-            <blockquote>“Fomos comemorar nosso aniversário de casamento e saímos encantados. A sobremesa de goiabada é imperdível!”</blockquote>
-            <figcaption>Ricardo e Paula</figcaption>
+            <blockquote>“Comemorei meu aniversário no Salão do Trono. Fui coroada pelo taverneiro! Experiência inesquecível.”</blockquote>
+            <figcaption>Lady Beatriz, de Vila Serena</figcaption>
           </figure>
           <figure class="depoimento">
-            <blockquote>“Ótima carta de vinhos e pratos que mudam a cada estação. Sempre tem uma novidade para provar.”</blockquote>
-            <figcaption>João P.</figcaption>
+            <blockquote>“As poções sem álcool são tão boas quanto as encantadas. Voltaremos na próxima lua cheia.”</blockquote>
+            <figcaption>Clã dos Andrade</figcaption>
           </figure>
         </div>
         <p class="aviso">Depoimentos ilustrativos.</p>
       </div>
     </section>
 
-    <section class="secao secao--escura" id="reserva">
+    <section class="secao secao--madeira" id="reserva">
       <div class="container reserva">
         <div class="reserva__texto">
           <p class="sobretitulo">Reservas</p>
-          <h2>Garanta a sua mesa</h2>
-          <p>Preencha o formulário e confirmaremos sua reserva por telefone ou e-mail. Para grupos com mais de 10 pessoas, fale diretamente com a gente.</p>
+          <h2>Garanta seu lugar à mesa</h2>
+          <p>Envie seu pedido por mensageiro (este formulário) e o taverneiro confirmará sua reserva por telefone. Grupos com mais de 12 aventureiros devem falar diretamente conosco.</p>
+          <div class="divisor divisor--esquerda" aria-hidden="true"><span>⚔</span></div>
         </div>
         <form class="form" id="form-reserva" novalidate>
           <div class="campo">
-            <label for="nome">Nome</label>
+            <label for="nome">Nome do aventureiro</label>
             <input id="nome" name="nome" type="text" autocomplete="name" required>
           </div>
           <div class="campo">
@@ -175,17 +171,27 @@
             <div class="campo">
               <label for="horario">Horário</label>
               <select id="horario" name="horario" required>
-                <option value="">Selecione</option>
-                <option>12:00</option><option>13:00</option><option>14:00</option>
-                <option>19:00</option><option>20:00</option><option>21:00</option><option>22:00</option>
+                <option value="">Escolha</option>
+                <option>18:00</option><option>19:00</option><option>20:00</option>
+                <option>21:00</option><option>22:00</option>
               </select>
             </div>
           </div>
-          <div class="campo">
-            <label for="pessoas">Número de pessoas</label>
-            <input id="pessoas" name="pessoas" type="number" min="1" max="10" value="2" required>
+          <div class="campo-duplo">
+            <div class="campo">
+              <label for="pessoas">Tamanho do grupo</label>
+              <input id="pessoas" name="pessoas" type="number" min="1" max="12" value="2" required>
+            </div>
+            <div class="campo">
+              <label for="salao">Salão</label>
+              <select id="salao" name="salao" required>
+                <option>A Taverna</option>
+                <option>A Masmorra</option>
+                <option>Salão do Trono</option>
+              </select>
+            </div>
           </div>
-          <button type="submit" class="btn btn--claro">Solicitar reserva</button>
+          <button type="submit" class="btn btn--ouro">Enviar mensageiro</button>
           <p class="form__mensagem" id="form-mensagem" role="status"></p>
         </form>
       </div>
@@ -193,24 +199,23 @@
 
     <section class="secao" id="contato">
       <div class="container contato">
-        <div>
-          <p class="sobretitulo">Visite-nos</p>
-          <h2>Onde estamos</h2>
-          <p class="contato__item"><strong>Endereço</strong><br>Rua das Ervas, 123 · Jardim Primavera<br>São Paulo, SP</p>
+        <div class="pergaminho pergaminho--pequeno">
+          <h2>Onde nos encontrar</h2>
+          <p class="contato__item"><strong>Endereço</strong><br>Estrada dos Mercadores, 777 · Vila do Castelo<br>São Paulo, SP</p>
           <p class="contato__item"><strong>Telefone</strong><br>(11) 4000-0000</p>
-          <p class="contato__item"><strong>E-mail</strong><br>contato@casaalecrim.exemplo</p>
+          <p class="contato__item"><strong>Corvo-correio</strong><br>taverneiro@javalidourado.exemplo</p>
         </div>
-        <div>
-          <h3>Horário de funcionamento</h3>
+        <div class="pergaminho pergaminho--pequeno">
+          <h2>Portões abertos</h2>
           <table class="horarios">
             <tbody>
-              <tr><th>Segunda</th><td>Fechado</td></tr>
-              <tr><th>Terça a quinta</th><td>12h às 15h · 19h às 23h</td></tr>
-              <tr><th>Sexta e sábado</th><td>12h às 16h · 19h às 0h</td></tr>
-              <tr><th>Domingo</th><td>12h às 17h</td></tr>
+              <tr><th>Segunda</th><td>Portões fechados</td></tr>
+              <tr><th>Terça a quinta</th><td>18h às 23h</td></tr>
+              <tr><th>Sexta e sábado</th><td>18h às 1h</td></tr>
+              <tr><th>Domingo</th><td>12h às 22h</td></tr>
             </tbody>
           </table>
-          <p class="aviso">Endereço, telefone e e-mail fictícios.</p>
+          <p class="aviso aviso--esquerda">Taverna, endereço, telefone e e-mail fictícios.</p>
         </div>
       </div>
     </section>
@@ -218,8 +223,8 @@
 
   <footer class="rodape">
     <div class="container rodape__inner">
-      <p>© <span id="ano"></span> Casa Alecrim. Restaurante fictício para demonstração.</p>
-      <a href="#inicio">Voltar ao topo ↑</a>
+      <p>© <span id="ano"></span> Taverna do Javali Dourado. Taverna fictícia para demonstração.</p>
+      <a href="#inicio">Voltar ao portão ↑</a>
     </div>
   </footer>
 

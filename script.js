@@ -1,30 +1,30 @@
-// Cardápio da Casa Alecrim (restaurante fictício)
+// Cardápio da Taverna do Javali Dourado (taverna fictícia)
 const CARDAPIO = {
   entradas: [
-    { emoji: "🥖", nome: "Pão de fermentação natural", desc: "Saído do forno a lenha, com manteiga de ervas e flor de sal.", preco: 24 },
-    { emoji: "🧀", nome: "Pastéis de queijo canastra", desc: "Massa crocante, queijo da serra e geleia de pimenta.", preco: 38, selo: "Favorito" },
-    { emoji: "🥗", nome: "Salada da horta", desc: "Folhas orgânicas, abóbora assada, castanha-do-pará e vinagrete de laranja.", preco: 36 },
-    { emoji: "🍤", nome: "Bolinho de camarão", desc: "Camarão, mandioca e coentro, com maionese de limão-cravo.", preco: 46 },
+    { emoji: "🍟", nome: "Escudos do Bárbaro", desc: "Batatas rústicas com casca, alecrim e alho assado na brasa.", preco: 32 },
+    { emoji: "🧅", nome: "Anéis de Cebola do Feiticeiro", desc: "Empanados em massa de cerveja, com molho de mostarda e mel.", preco: 34, selo: "Favorito" },
+    { emoji: "🍗", nome: "Asas do Grifo", desc: "Asinhas de frango laqueadas com molho defumado de pimenta.", preco: 42 },
+    { emoji: "🧀", nome: "Tábua do Castelo", desc: "Queijos curados, linguiça artesanal, pão de centeio e geleia de frutas vermelhas.", preco: 68 },
   ],
   principais: [
-    { emoji: "🦆", nome: "Arroz de pato", desc: "Pato confitado, linguiça artesanal, azeitonas e laranja.", preco: 89, selo: "Da casa" },
-    { emoji: "🐟", nome: "Peixe do dia na folha de bananeira", desc: "Com purê de banana-da-terra, farofa de castanha e vinagrete.", preco: 94 },
-    { emoji: "🥩", nome: "Costela no forno a lenha", desc: "Assada por 12 horas, com mandioca cremosa e couve crocante.", preco: 98 },
-    { emoji: "🍄", nome: "Risoto de cogumelos", desc: "Cogumelos frescos, queijo da Serra da Mantiqueira e alecrim.", preco: 78, selo: "Vegetariano" },
-    { emoji: "🍗", nome: "Galinha caipira com quiabo", desc: "Receita de família, servida com angu e pimenta biquinho.", preco: 82 },
-    { emoji: "🌱", nome: "Moqueca de palmito e banana", desc: "Leite de coco, dendê e arroz de coco. Totalmente vegetal.", preco: 74, selo: "Vegano" },
+    { emoji: "🐗", nome: "O Javali Dourado", desc: "Blend de 200 g na brasa, queijo prato derretido, bacon crocante e cebola caramelizada no pão brioche.", preco: 49, selo: "Da casa" },
+    { emoji: "🐉", nome: "Fúria do Dragão", desc: "Blend de 180 g, cheddar, jalapeño, maionese de pimenta-fantasma e pão escuro.", preco: 52, selo: "Picante" },
+    { emoji: "⚔️", nome: "Cavaleiro Real", desc: "Dois blends de 150 g, queijo coalho, ovo, bacon e molho da casa. Para quem voltou de batalha.", preco: 64 },
+    { emoji: "🧙", nome: "Grimório do Mago", desc: "Blend de 180 g, gorgonzola, cogumelos salteados e mel de flores silvestres.", preco: 54 },
+    { emoji: "🌲", nome: "Elfo da Floresta", desc: "Hambúrguer de grão-de-bico e cogumelos, rúcula, tomate assado e maionese verde.", preco: 46, selo: "Vegano" },
+    { emoji: "👹", nome: "Banquete do Ogro", desc: "Três blends, três queijos, bacon, onion rings e molho barbecue. Ninguém termina sozinho.", preco: 89 },
   ],
   sobremesas: [
-    { emoji: "🍮", nome: "Pudim de leite", desc: "Clássico, cremoso e com calda de caramelo no ponto.", preco: 26 },
-    { emoji: "🧀", nome: "Romeu e Julieta", desc: "Queijo minas assado com goiabada cascão quente.", preco: 32, selo: "Favorito" },
-    { emoji: "🍫", nome: "Bolo de chocolate do forno", desc: "Servido quente, com sorvete de doce de leite.", preco: 34 },
-    { emoji: "🥭", nome: "Sorbet de manga com maracujá", desc: "Leve, refrescante e sem lactose.", preco: 24 },
+    { emoji: "🍎", nome: "Torta da Rainha", desc: "Torta de maçã com canela servida quente com sorvete de creme.", preco: 28 },
+    { emoji: "🍯", nome: "Favo do Alquimista", desc: "Pão rústico tostado, mel, nozes e queijo cremoso.", preco: 26 },
+    { emoji: "🍫", nome: "Pedra da Masmorra", desc: "Brownie denso de chocolate amargo com calda quente.", preco: 30, selo: "Favorito" },
+    { emoji: "🍓", nome: "Cálice do Bardo", desc: "Frutas vermelhas, creme de mascarpone e farofa de biscoito.", preco: 29 },
   ],
   bebidas: [
-    { emoji: "🍋", nome: "Limonada de alecrim", desc: "Limão-siciliano, alecrim fresco e água com gás.", preco: 16 },
-    { emoji: "🍹", nome: "Caipirinha de caju", desc: "Cachaça artesanal, caju e limão.", preco: 28 },
-    { emoji: "🍷", nome: "Taça de vinho da casa", desc: "Tinto ou branco, selecionados pelo nosso sommelier.", preco: 32 },
-    { emoji: "☕", nome: "Café coado", desc: "Grãos especiais do sul de Minas.", preco: 9 },
+    { emoji: "🍯", nome: "Hidromel da Casa", desc: "Bebida de mel fermentado, servida gelada em cálice de barro.", preco: 26, selo: "Encantada" },
+    { emoji: "🍺", nome: "Caneca do Taverneiro", desc: "Cerveja artesanal do dia, 500 ml.", preco: 24 },
+    { emoji: "🧪", nome: "Poção da Cura", desc: "Suco de frutas vermelhas, hortelã e água com gás. Sem álcool.", preco: 18 },
+    { emoji: "🔮", nome: "Elixir do Mago", desc: "Chá gelado de hibisco que muda de cor com limão. Sem álcool.", preco: 18 },
   ],
 };
 
@@ -105,7 +105,7 @@ form.addEventListener("submit", (evento) => {
   });
 
   if (!valido) {
-    mensagem.textContent = "Por favor, preencha todos os campos corretamente.";
+    mensagem.textContent = "O mensageiro precisa de todos os campos preenchidos corretamente.";
     mensagem.className = "form__mensagem falha";
     return;
   }
@@ -113,7 +113,7 @@ form.addEventListener("submit", (evento) => {
   const dados = new FormData(form);
   const [ano, mes, dia] = dados.get("data").split("-");
   const nome = dados.get("nome").trim().split(" ")[0];
-  mensagem.textContent = `Obrigado, ${nome}! Recebemos seu pedido para ${dados.get("pessoas")} pessoa(s) em ${dia}/${mes}/${ano} às ${dados.get("horario")}. Entraremos em contato para confirmar.`;
+  mensagem.textContent = `Saudações, ${nome}! Recebemos seu pedido para ${dados.get("pessoas")} aventureiro(s) no salão ${dados.get("salao")} em ${dia}/${mes}/${ano} às ${dados.get("horario")}. O taverneiro entrará em contato para confirmar.`;
   mensagem.className = "form__mensagem sucesso";
   form.reset();
   document.getElementById("pessoas").value = 2;
